@@ -7,3 +7,9 @@ Welcome to the data_table_experiments wiki!
 
 ## customize toolbar
 - https://stackoverflow.com/questions/38661269/react-data-grid-can-you-add-your-own-components-to-the-toolbar
+
+## flow (TBD)
+- mount 
+- render with data for default date range 
+- fetch data when date range is updated 
+- re-render with data fetched
