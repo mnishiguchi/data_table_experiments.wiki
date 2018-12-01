@@ -5,5 +5,5 @@ Welcome to the data_table_experiments wiki!
 - https://stackoverflow.com/questions/32612690/bootstrap-4-glyphicons-migration
 - https://facebook.github.io/create-react-app/docs/adding-bootstrap
 
-#### TODO
-- find a way to show trash icon on react-data-grid with bootstrap4
+## customize toolbar
+- https://stackoverflow.com/questions/38661269/react-data-grid-can-you-add-your-own-components-to-the-toolbar
